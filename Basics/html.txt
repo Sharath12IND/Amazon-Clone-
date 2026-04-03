@@ -1,0 +1,270 @@
+- syntax of html 
+- Headings ( h1, h2 , h3, h4, h5 ,h6)
+- paragraphs
+- Lists ( Ordered Lists & Unordered Lists )
+- anchor tags
+- image tag
+
+-----
+
+HTML (parent) -> head + body
+
+<b> - > bold
+<br> line break No end tag for </br>
+<hr>Thematic break 
+
+<ul> 
+    <li>Name</li>
+    <li>College</li>
+</ul>
+
+
+<div> - division - it is a container tag used to group HTML elements together. (block)
+<span> - divison (inline)
+---
+
+- <header> - a tag is used for top content of a page or a section ( title , logo , navigation)
+- <main> - tag which contains the main content of a website.
+- <nav> - a tag is used for navigation links .
+- <footer> a tag is used for bottom content of a page 
+- <article> - tag is used for independent self-contained content
+- <section> - tag is used to group a similar content
+- <aside> - tag is used fro side content related to main content
+
+<div>
+    <h1>Sharath</h1>
+    <h2>Chandra<h2>
+    <h3>Bandaari</h3>
+</div>
+
+- inline styling ex : <p style="key:value;"> Hi </p>
+
+<p> 5 &lt 10 </p>
+
+& - &amp;
+< - &lt;
+> - &gt;
+" - &quot;
+hearts - &hearts;
+
+
+
+
+---------
+HTML Formatting elements
+
+<p> This is <b>Sharath</b> </p>
+
+- <b> - bold text 
+- <strong> - strong text
+- <i> - italic text
+- <em> - emphasized text
+- <mark> - Marked text
+- <del> - delete text
+
+- <small> - small text
+
+- <ins> Insterted text
+- <sub> - subscript text
+- <sup> - superscript text
+
+
+-----
+<form> - element is used to create an HTML form for user input
+
+input
+label 
+for
+id
+placeholder
+reset
+
+-----------
+HTML Tables - an html tables is used to display data in rows and cols ( ex: marklist, timetable, pricelist)
+
+<table> 
+ 
+<tr> 
+    <th>Name of Student</th>
+    <th>Roll No:</th>
+</tr>
+
+<tr>
+    <td>Sharath</td>
+    <td> 09 </td>
+ </tr>
+
+ <tr> 
+    <td>Chaitra</td>
+    <td> 06 </td>
+ </tr>
+
+</table>
+
+
+---------
+18-02-2026
+
+table in HTML? - HTML table is used to display data in rows and cols
+
+tr - table row
+th - table header
+td - table data
+
+<table>
+
+<tr>
+<th>
+</th>
+</tr>
+
+<tr>
+<td>
+</td>
+</tr>
+
+</table>
+
+cell paddding - space inside the cell ( between content and border)
+cell spacing - space betweeen cells
+
+
+rowspan - used to merge rows ( vertical merge)
+colspan - used to merge columns ( horizontal merge)
+
+
+CSS - Cascading style sheet : a language we use to style a web page
+It describes how HTML elements are to be displayed on screen , paper or in any other media 
+
+property - color, background color , border etc
+
+
+h1 - selector
+h1{
+
+}
+
+
+Inline>internal>external
+
+
+property : value;
+
+
+CSS types :
+
+Inline Styling - Done
+Internal Styling - Done
+External Styling
+
+
+CSS Properties:
+
+1.Height
+2.width
+3.color
+4.background-color
+5.font-family
+6.border
+
+----
+1.padding ( padding left,right,bottom,top)
+2.margin ( margin-top, margin-right, margin-left, margin-right, margin bottom)
+3.text-align
+4.font-size
+5.border-radius
+6.line-Height
+7.text-decoration
+
+px - pixel
+
+padding : Space inside an element
+It creates space between content and border
+padding:10px;
+
+margin - Space outisde an element
+It creates space around the element
+
+text-allign : Controls text alignment
+
+border-radius: makes corners rounded
+
+line-height - space between lines of text
+
+Font-size : Changes text size
+
+--------------
+CSS Display property
+Opacity
+CSS Transformations - rotate ,scale,translate , skew
+CSS Transitions - used to create smooth animation between 2 states ( normal -> hover )
+CSS Box shadow
+
+
+CSS Display property : The display property defines how an element appears on the page
+
+
+display : block - Takes full width , starts on new line 
+display : inline - does not start on a new line , takes only required width 
+display : inline-block - is a combination of inline and block 
+
+opacity: it controls transparent
+0-1
+
+transform:rotate(45deg);
+transform:scale(0.2)
+transform:translate(50px);
+
+transform:skew(20deg)
+
+
+transition: background-color 10s ease;
+
+
+=-----------------------------------------------
+
+Top 10 Most Important JavaScript Methods 
+
+1.Math.floor - rounds the previous value
+2.push - adding the element
+3.pop - removing the element
+4.map - transforms the array
+5.filter - will filter the values in array
+6.forEach - loop array 
+7.includes - it checks values if it exits
+8.slice - copy of array
+9.splice - add/modify elements
+10.split - convert string to array
+
+
+DOM ( very very important in JavaScript):
+
+
+DOM - Document Object Model -> It's a way for JavaScript to access and change HTML & CSS
+ document - > html( head , body) -> h1,h2,p ,lists , div , 
+
+
+
+Why DOM is used?
+
+- to change text
+- to change color
+- to add elements
+- to remove elements
+
+
+
+
+
+a=[1,2,3,4,5]
+
+0 - 1
+1 - 2
+2 - 3
+3 - 4
+4 - 5
+5 - 6
+6 - 7 
+8 - 8
+
+a.slice(0,9) => 1,2,3,4,5,6,7,8
